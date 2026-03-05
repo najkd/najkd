@@ -1,82 +1,81 @@
 Hi, I'm Najoua Kaddioui El Idrissi
 
-<!--
-
 Second-year Development Student focused on backend engineering and building structured, database-driven applications.
 
 🚀 About Me
 
-🎓 Second-year development student
+🎓 Second-year Development Student
 
-💻 Strong focus on backend logic and database design
+💻 Focused on backend logic and database design
 
-📚 Continuously improving clean code and problem-solving skills
+📚 Improving clean code and problem-solving skills
 
 🔐 Interested in authentication systems and secure web applications
 
 🎯 Currently Focusing On
 
--Laravel
+Laravel
 
--PDO (PHP Data Objects)
+PDO (PHP Data Objects)
 
--JavaScript
+JavaScript
 
--Backend architecture improvement
+Backend architecture improvement
 
-🧠 Backend:
+🧠 Backend
+Languages
 
-Languages & Technologies:
+PHP
 
--PHP
+Java
 
--Java
+Python
 
--Python
+SQL
 
--SQL
+Database Systems
 
-Database Systems:
+MySQL
 
--MySQL
+SQL Server
 
--SQL Server
+Backend Concepts
 
--Authentication systems
+Authentication systems
 
--CRUD operations
+CRUD operations
 
--Database relationships
+Database relationships
 
--MVC structure
+MVC architecture
 
-🎨 Frontend:
+🎨 Frontend
 
--HTML
+HTML
 
--CSS
+CSS
 
--JavaScript
+JavaScript
 
-🛠 Tools & Environment:
+🛠 Tools & Environment
 
--VS Code
+VS Code
 
--Apache NetBeans
+Apache NetBeans
 
--PyCharm
+PyCharm
 
--XAMPP
+XAMPP
 
--MySQL Workbench
+MySQL Workbench
 
--phpMyAdmin
+phpMyAdmin
 
--SQL Server Management Studio
+SQL Server Management Studio
 
--GitHub
+GitHub
 
--FileZilla
+FileZilla
 
 📌 Projects
 
@@ -88,4 +87,3 @@ Working toward more complete full-stack applications.
 LinkedIn: https://linkedin.com/in/your-link
 
 Email: najwakaddioui500@gmail.com
--->
