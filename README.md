@@ -77,6 +77,8 @@ GitHub
 
 FileZilla
 
+PowerDesigner
+
 📌 Projects
 
 Currently building structured backend-focused projects.
